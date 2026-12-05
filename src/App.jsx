@@ -1,25 +1,19 @@
-import About from "./Components/About/About";
-import Experience from "./Components/Experience/Experience";
-import Footer from "./Components/Footer/Footer";
-import Home from "./Components/Home/Home";
-import Navbar from "./Components/Navbar/Navbar";
-import Projects from "./Components/Projects/Projects";
-import ImageGallery from "./Components/ImageGallery/ImageGallery";
-
+import Navbar from './Components/Navbar/Navbar'
+import Home from './Components/Home/Home'
+import About from './Components/About/About'
+import Projects from './Components/Projects/Projects'
+import Contact from './Components/Contact/Contact'
 
 function App() {
   return (
-    <div className="bg-[#9e0696] w-[100%] mx-auto min-h-screen overflow-hidden">
+    <div>
       <Navbar />
       <Home />
       <About />
-      <Experience />
       <Projects />
-      <ImageGallery />
-    
-      <Footer />
+      <Contact />
     </div>
-  );
+  )
 }
 
-export default App;
+export default App
